@@ -14,7 +14,7 @@
 
 </div>
 
-<img width="800" height="700" alt="demo" src="https://github.com/user-attachments/assets/a60b3831-84af-4d9f-9a1d-ec96fca214cd" />
+<img width="900" height="450" alt="demo" src="https://github.com/user-attachments/assets/a60b3831-84af-4d9f-9a1d-ec96fca214cd" />
 
 
 ## 🎯 Why AgentMesh?
